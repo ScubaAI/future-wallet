@@ -1,0 +1,1 @@
+// Root layout (Matrix theme)`r`nexport default function Layout({ children }) {`r`n  return (`r`n    <div className="min-h-screen bg-black text-green-400 antialiased">`r`n      {children}`r`n    </div>`r`n  );`r`n}
